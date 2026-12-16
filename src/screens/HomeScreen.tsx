@@ -58,7 +58,10 @@ export default function HomeScreen() {
       <div className={styles.overlay} />
       <div className={styles.content}>
         <section className={styles.currentSection}>
-          {loading && <p className={styles.muted}>Loading…</p>}
+          {!selectedCity && (
+            <p className={styles.muted}>No city selected. Add one on the Cities screen.</p>
+          )}
+          {loading && selectedCity && <p className={styles.muted}>Loading…</p>}
           {error && (
             <div className={styles.errorBlock}>
               <p>{error}</p>

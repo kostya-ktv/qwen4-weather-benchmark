@@ -11,7 +11,11 @@ export default function CitiesScreen() {
   return (
     <div className={styles.screen}>
       <h1 className={styles.title}>Cities</h1>
-      <SearchBox onResults={setResults} placeholder="Search Location..." />
+      <SearchBox
+        onResults={setResults}
+        onSelect={(c) => addCity({ ...c, id: `geo-${c.id}` })}
+        placeholder="Search Location..."
+      />
       {results.length > 0 && (
         <>
           <h2 className={styles.subtitle}>Search results</h2>
