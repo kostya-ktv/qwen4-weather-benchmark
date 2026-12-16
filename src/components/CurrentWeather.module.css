@@ -1,0 +1,55 @@
+.block {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.temp {
+  font-size: 96px;
+  font-weight: 300;
+  line-height: 1;
+}
+
+.cityRow {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.city {
+  font-size: 40px;
+  font-weight: 400;
+  margin: 0;
+}
+
+.icon {
+  color: #fff;
+}
+
+.meta {
+  margin-top: 6px;
+  font-size: 15px;
+  font-weight: 300;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+@media (max-width: 1023px) {
+  .temp {
+    font-size: 72px;
+  }
+  .city {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 599px) {
+  .temp {
+    font-size: 56px;
+  }
+  .city {
+    font-size: 26px;
+  }
+  .block {
+    gap: 20px;
+  }
+}

@@ -1,0 +1,19 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 32px 0;
+  color: rgba(255, 255, 255, 0.85);
+  text-align: center;
+}
+
+.retry {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.6);
+  padding: 4px 2px;
+  color: #fff;
+}
+
+.retry:hover {
+  border-bottom-color: #fff;
+}

@@ -1,0 +1,36 @@
+.heading {
+  font-size: 18px;
+  font-weight: 400;
+  margin: 0 0 16px;
+}
+
+.list {
+  max-height: 320px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 48px 1fr auto;
+  align-items: center;
+  padding: 10px 0;
+}
+
+.icon {
+  color: #fff;
+}
+
+.time {
+  font-size: 16px;
+}
+
+.condition {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 14px;
+  font-weight: 300;
+}
+
+.temp {
+  font-size: 18px;
+}

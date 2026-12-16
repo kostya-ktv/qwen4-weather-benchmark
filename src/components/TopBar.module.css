@@ -1,0 +1,53 @@
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 24px 40px;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.bolt {
+  margin-left: 2px;
+}
+
+.menu {
+  display: flex;
+  gap: 20px;
+}
+
+.menu button {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 14px;
+  letter-spacing: 0.4px;
+  padding: 4px 0;
+  border-bottom: 1px solid transparent;
+}
+
+.menu button:hover {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.menu button.active {
+  color: #fff;
+  border-bottom-color: rgba(255, 255, 255, 0.6);
+}
+
+.extra {
+  margin-left: auto;
+  min-width: 0;
+}
+
+@media (max-width: 1023px) {
+  .bar {
+    padding: 20px 24px;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+}

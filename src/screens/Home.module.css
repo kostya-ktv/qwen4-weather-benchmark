@@ -1,0 +1,72 @@
+.home {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+}
+
+.barArea {
+  grid-area: bar;
+}
+
+.current {
+  display: flex;
+  align-items: center;
+  min-height: 32dvh;
+  padding: 24px 40px 48px;
+}
+
+.panel {
+  background: rgba(20, 40, 55, 0.35);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  padding: 32px 40px 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.searchSlot {
+  margin-bottom: 8px;
+}
+
+.empty {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 15px;
+  padding: 8px 0;
+}
+
+@media (min-width: 1024px) {
+  .home {
+    display: grid;
+    grid-template-columns: 1fr 37%;
+    grid-template-rows: auto 1fr;
+    grid-template-areas:
+      'bar panel'
+      'current panel';
+    height: 100dvh;
+  }
+
+  .current {
+    grid-area: current;
+    align-items: flex-end;
+    min-height: 0;
+    padding: 0 40px 80px;
+  }
+
+  .panel {
+    grid-area: panel;
+    overflow-y: auto;
+  }
+}
+
+@media (max-width: 599px) {
+  .current {
+    padding: 8px 24px 32px;
+  }
+
+  .panel {
+    padding: 24px 24px 40px;
+  }
+}

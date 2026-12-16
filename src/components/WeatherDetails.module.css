@@ -1,0 +1,46 @@
+.heading {
+  font-size: 18px;
+  font-weight: 400;
+  margin: 8px 0 24px;
+}
+
+.condition {
+  font-size: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  margin: 0 0 8px;
+}
+
+.rows {
+  margin: 0 0 8px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr auto 40px;
+  align-items: center;
+  padding: 14px 0;
+}
+
+.label {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 16px;
+  font-weight: 300;
+}
+
+.value {
+  font-size: 16px;
+  text-align: right;
+}
+
+.icon {
+  justify-self: end;
+  color: #fff;
+}
+
+.divider {
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.4);
+  margin: 16px 0 24px;
+}
