@@ -1,0 +1,208 @@
+.screen {
+  position: relative;
+  min-height: 100vh;
+  color: #fff;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.screen[data-bg='clear-day'] { background-image: url('/backgrounds/clear-day.jpg'); }
+.screen[data-bg='clear-night'] { background-image: url('/backgrounds/clear-night.jpg'); }
+.screen[data-bg='partly-cloudy'] { background-image: url('/backgrounds/partly-cloudy.jpg'); }
+.screen[data-bg='overcast'] { background-image: url('/backgrounds/overcast.jpg'); }
+.screen[data-bg='fog'] { background-image: url('/backgrounds/fog.jpg'); }
+.screen[data-bg='rain'] { background-image: url('/backgrounds/rain.jpg'); }
+.screen[data-bg='snow'] { background-image: url('/backgrounds/snow.jpg'); }
+.screen[data-bg='thunderstorm'] { background-image: url('/backgrounds/thunderstorm.jpg'); }
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(10, 20, 30, 0.35);
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr;
+  min-height: 100vh;
+}
+
+.currentSection {
+  display: flex;
+  align-items: flex-end;
+  padding: 24px;
+  min-height: 40vh;
+}
+
+.currentRow {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.bigTemp {
+  font-size: 96px;
+  font-weight: 300;
+  line-height: 1;
+}
+
+.cityBlock {
+  display: flex;
+  flex-direction: column;
+}
+
+.city {
+  font-size: 40px;
+  font-weight: 400;
+  margin: 0;
+}
+
+.dateTime {
+  margin: 4px 0 0;
+  color: rgba(255, 255, 255, 0.6);
+  font-weight: 300;
+}
+
+.currentIcon {
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.3));
+}
+
+.muted {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.errorBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.retryBtn {
+  align-self: flex-start;
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: #fff;
+  padding: 8px 20px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.panel {
+  background: rgba(20, 40, 55, 0.35);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.panelHeading {
+  font-size: 18px;
+  font-weight: 400;
+  margin: 16px 0 0;
+}
+
+.condition {
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  margin: 0;
+}
+
+.rows {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.rows li {
+  display: grid;
+  grid-template-columns: 1fr auto 40px;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.rowLabel {
+  color: rgba(255, 255, 255, 0.6);
+  font-weight: 300;
+}
+
+.rowValue {
+  text-align: right;
+  padding-right: 12px;
+}
+
+.iconMax { color: #e8a0a0; }
+.iconMin { color: #8aa6e8; }
+
+.divider {
+  border-top: 1px solid rgba(255, 255, 255, 0.4);
+  margin: 8px 0;
+}
+
+.forecastList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 40vh;
+  overflow-y: auto;
+}
+
+.forecastRow {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 12px 0;
+}
+
+.forecastText {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.forecastTime {
+  font-weight: 400;
+}
+
+.forecastCondition {
+  color: rgba(255, 255, 255, 0.6);
+  font-weight: 300;
+  font-size: 14px;
+}
+
+.forecastTemp {
+  font-size: 20px;
+  font-weight: 300;
+}
+
+/* Tablet */
+@media (min-width: 600px) {
+  .bigTemp { font-size: 120px; }
+  .city { font-size: 48px; }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+  .content {
+    grid-template-columns: 1fr 37%;
+  }
+
+  .currentSection {
+    align-items: flex-end;
+    padding: 48px;
+  }
+
+  .bigTemp { font-size: 160px; }
+  .city { font-size: 56px; }
+
+  .panel {
+    padding: 48px 32px;
+    max-height: 100vh;
+    overflow-y: auto;
+  }
+}

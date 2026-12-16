@@ -1,0 +1,117 @@
+.screen {
+  position: relative;
+  min-height: 100vh;
+  color: #fff;
+  padding: 24px;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 300;
+  margin: 8px 0 24px;
+}
+
+.subtitle {
+  font-size: 18px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.6);
+  margin: 32px 0 8px;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.day {
+  flex: 1;
+  font-weight: 400;
+}
+
+.condition {
+  flex: 1;
+  color: rgba(255, 255, 255, 0.6);
+  font-weight: 300;
+}
+
+.max { color: #e8a0a0; }
+.min { color: #8aa6e8; }
+
+.cityBtn,
+.actionBtn {
+  background: none;
+  border: none;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 0;
+}
+
+.cityBtn {
+  flex: 1;
+  text-align: left;
+  font-size: 16px;
+}
+
+.actionBtn {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 14px;
+}
+
+.actionBtn:hover {
+  color: #fff;
+}
+
+.selectedMark {
+  color: #e8c260;
+  margin-left: 8px;
+}
+
+.optionRow {
+  display: flex;
+  gap: 24px;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 300;
+}
+
+.muted {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.errorBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.retryBtn {
+  align-self: flex-start;
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: #fff;
+  padding: 8px 20px;
+  font: inherit;
+  cursor: pointer;
+}

@@ -1,0 +1,66 @@
+.shell {
+  min-height: 100vh;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  background: none;
+  border: none;
+  color: #fff;
+  font-family: inherit;
+  font-size: 28px;
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: -0.02em;
+}
+
+.bolt {
+  color: #e8c260;
+}
+
+.nav {
+  display: flex;
+  gap: 20px;
+}
+
+.navLink,
+.navActive {
+  background: none;
+  border: none;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 300;
+  cursor: pointer;
+  padding: 4px 0;
+}
+
+.navLink {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.navLink:hover {
+  color: #fff;
+}
+
+.navActive {
+  color: #fff;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.main {
+  min-height: 100vh;
+}
