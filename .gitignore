@@ -6,3 +6,5 @@ dist
 .playwright-mcp
 *.log
 runs/
+shot-*.png
+test-*.png
